@@ -15,7 +15,10 @@ Ini adalah versi alternatif kode program Financial Aura yang khusus dijalankan d
 - Fitur riwayat mengambil waktu berdasarkan zona yang di atur, jadi tidak fleksibel
 - Bisa dijalankan di Google Collab
 
-##Cara mengubah zona waktu
+
+##Cara mengubah zona waktu:
+
+
 Di line 289, pada bagian function riwayat, dibagian ini:
 
 ```bash
