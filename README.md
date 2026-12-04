@@ -17,7 +17,7 @@ Ini adalah versi alternatif kode program Financial Aura yang khusus dijalankan d
 
 ---
 
-#Cara mengubah zona waktu
+##Cara mengubah zona waktu
 
 Di line 289, pada bagian function riwayat, dibagian ini:
 
